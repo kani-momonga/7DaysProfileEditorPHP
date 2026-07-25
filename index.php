@@ -28,15 +28,15 @@ require_once __DIR__ . '/lang.php';
             margin-bottom: 20px;
         }
     </style>
-	<div class="text-end mb-3">
-        <small><?= t('nav.language') ?>:
-            <a href="?lang=en"><?= t('lang.english') ?></a> |
-            <a href="?lang=ja"><?= t('lang.japanese') ?></a>
-        </small>
-    </div>
 </head>
 <body>
     <div class="container">
+        <div class="text-end mb-3">
+            <small><?= t('nav.language') ?>:
+                <a href="?lang=en"><?= t('lang.english') ?></a> |
+                <a href="?lang=ja"><?= t('lang.japanese') ?></a>
+            </small>
+        </div>
         <h1><?= t('app.title') ?></h1>
         <p><?= t('app.subtitle') ?></p>
         
